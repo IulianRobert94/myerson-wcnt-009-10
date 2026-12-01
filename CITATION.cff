@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite Iulian Robert Andrei for this result. Claude (Anthropic) assisted with the programs and the verification."
+title: "Independent sets of signed subset sums: a5 = 341, b5 = 364, c4 = 18 (WCNT 009:10)"
+authors:
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    email: "andreiiulianrobert@gmail.com"
+    website: "https://github.com/IulianRobert94"
+repository-code: "https://github.com/IulianRobert94/myerson-wcnt-009-10"
+version: "1.0.0"
+date-released: "2026-12-02"
